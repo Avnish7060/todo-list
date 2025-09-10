@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <h1>Todo App</h1>
+            <div class="nav-buttons">
+                <button class="nav-btn active" onclick="showHome()">Home</button>
+                <button class="nav-btn" onclick="showAbout()">About</button>
+            </div>
+        </div>
+    </nav>
+
+    <div id="home" class="page">
+        <div class="container">
+            <h2>My Todo List</h2>
+            <div class="input-section">
+                <input type="text" id="todoInput" placeholder="Add a new task...">
+                <button onclick="addTodo()">Add</button>
+            </div>
+            <ul id="todoList"></ul>
+        </div>
+    </div>
+
+    <div id="about" class="page hidden">
+        <div class="about-container">
+            <div class="about-hero">
+                <h2>✨ About TaskMaster Pro</h2>
+                <p class="tagline">Elevate your productivity with elegance</p>
+            </div>
+            <div class="features">
+                <div class="feature">
+                    <div class="feature-icon">🎯</div>
+                    <h3>Focus & Clarity</h3>
+                    <p>Streamlined design helps you focus on what matters most</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">💾</div>
+                    <h3>Smart Storage</h3>
+                    <p>Your tasks are automatically saved locally in your browser</p>
+                </div>
+                <div class="feature">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Lightning Fast</h3>
+                    <p>Instant task management with smooth interactions</p>
+                </div>
+            </div>
+            <div class="about-footer">
+                <p>Built with passion for productivity enthusiasts</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
